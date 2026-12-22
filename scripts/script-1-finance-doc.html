@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Concept script sample: The Crash Nobody Saw — a ~10-minute finance documentary script with retention map, written as original practice work by Saad Ansari.">
+<title>The Crash Nobody Saw — Script · Saad Ansari Portfolio</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --surface: #141926;
+    --surface-2: #1b2233;
+    --text: #eef1f7;
+    --muted: #9aa4ba;
+    --accent: #ffd60a;
+    --accent-2: #39ff88;
+    --line: #2a3350;
+    --tag: #101623;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --surface-2: #eef1f7;
+      --text: #161922;
+      --muted: #5a6379;
+      --accent: #1a1a1a;
+      --accent-2: #0c7a43;
+      --line: #dde2ec;
+      --tag: #f0f1f5;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent-2); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { padding: 52px 0 34px; border-bottom: 1px solid var(--line); }
+  .back { display: inline-block; font-size: 14px; margin-bottom: 20px; }
+  .kicker {
+    font-size: 13px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent-2);
+  }
+  h1 {
+    font-size: clamp(28px, 4.5vw, 42px);
+    font-weight: 800; letter-spacing: -0.02em; margin-top: 10px;
+  }
+  .sub { color: var(--muted); margin-top: 10px; font-size: 16px; }
+  .badge {
+    display: inline-block; margin-top: 16px;
+    background: var(--tag); border: 1px solid var(--line);
+    color: var(--accent);
+    font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 5px 12px; border-radius: 999px;
+  }
+  .concept-note {
+    background: var(--surface); border: 1px solid var(--line);
+    border-left: 4px solid var(--accent); border-radius: 10px;
+    padding: 14px 18px; margin-top: 20px;
+    font-size: 14px; color: var(--muted);
+  }
+  .concept-note strong { color: var(--text); }
+  main { padding: 34px 0 10px; }
+  .doc { max-width: 780px; }
+  .doc h2 {
+    font-size: 19px; font-weight: 800; margin: 36px 0 12px;
+    padding-top: 24px; border-top: 1px solid var(--line);
+  }
+  .doc h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+  .doc p { margin: 10px 0; }
+  .doc ul { margin: 10px 0 10px 20px; }
+  .doc li { margin: 6px 0; }
+  .meta-list { list-style: none; margin-left: 0; }
+  .meta-list li { padding-left: 0; }
+  .meta-list li strong { display: inline-block; min-width: 170px; color: var(--text); }
+  .scene { margin: 26px 0; }
+  .scene h3 {
+    font-size: 14px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--accent-2); margin-bottom: 10px;
+  }
+  .vo {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 10px; padding: 12px 16px; margin: 10px 0; font-size: 15.5px;
+  }
+  .vo .label {
+    display: block; font-size: 11.5px; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 6px;
+  }
+  .marker { font-size: 13px; font-weight: 600; color: var(--accent-2); margin: 12px 0; }
+  .ph {
+    background: var(--surface-2); border: 1px dashed var(--accent); border-radius: 5px;
+    padding: 1px 7px; font-weight: 600; font-size: 0.9em;
+  }
+  .tbl-wrap { overflow-x: auto; margin: 14px 0; }
+  .tbl { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 14px; }
+  .tbl th {
+    text-align: left; font-size: 11.5px; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
+    padding: 8px 12px; border-bottom: 2px solid var(--line);
+  }
+  .tbl td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tbl td:first-child { white-space: nowrap; font-weight: 600; font-variant-numeric: tabular-nums; }
+  footer {
+    border-top: 1px solid var(--line);
+    margin-top: 44px; padding: 26px 0 56px;
+    color: var(--muted); font-size: 13.5px;
+  }
+  footer .note { margin-top: 8px; }
+  @media (max-width: 600px) {
+    header { padding: 36px 0 26px; }
+    .meta-list li strong { display: block; min-width: 0; margin-bottom: 2px; }
+  }
+  @media print {
+    @page { margin: 12mm; }
+    body { background: #fff; color: #111; }
+    .back { display: none; }
+    header { padding: 0 0 16px; border-bottom: 1px solid #ccc; }
+    .kicker { color: #0c7a43; }
+    h1 { color: #111; }
+    .sub, .doc, .doc li, .doc p, .doc h2 { color: #111; }
+    .doc h2 { border-top-color: #ccc; }
+    .badge { color: #7a5c00; background: #fff; border-color: #ffd60a; }
+    .concept-note { background: #fff; border-color: #ccc; border-left-color: #ffd60a; color: #444; }
+    .scene h3, .marker { color: #0c7a43; }
+    .vo { background: #fff; border-color: #ccc; }
+    .vo .label { color: #555; }
+    .ph { background: #fff; border-color: #888; color: #111; }
+    .tbl th { color: #555; border-bottom-color: #999; }
+    .tbl td { border-bottom-color: #ddd; }
+    footer { border-top-color: #ccc; color: #555; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="back" href="../index.html">&larr; Back to portfolio</a>
+    <div class="kicker">Portfolio &mdash; Concept Work</div>
+    <h1>The Crash Nobody Saw</h1>
+    <p class="sub">Script sample &middot; Finance documentary &middot; ~10 min</p>
+    <span class="badge">Concept Work / Practice Sample</span>
+    <div class="concept-note">
+      <strong>Concept work, not client work.</strong> Original script written for the Saad Ansari
+      concept portfolio &mdash; not paid or client work. No client names, brands or numbers are
+      claimed anywhere on this page. It is written to show structure, pacing and retention
+      design: cold-open hook, act structure, open loops, chapter beats and a CTA that fits
+      the topic.
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="doc">
+
+    <h2>Video meta (as written for the sample)</h2>
+    <ul class="meta-list">
+      <li><strong>Title</strong> The Crash Nobody Saw</li>
+      <li><strong>Format</strong> Documentary-style long-form, 9:00&ndash;11:00</li>
+      <li><strong>Thumbnail on file</strong> <a href="../thumbnails/fd-1-crash.svg">fd-1-crash.svg</a> (&ldquo;THE CRASH NOBODY SAW&rdquo;)</li>
+      <li><strong>Target channel voice</strong> Finance documentary, calm narrator, no shouting</li>
+    </ul>
+
+    <h2>Retention map</h2>
+    <ul>
+      <li>0:00&ndash;0:25 &mdash; cold open with the moment of the crash</li>
+      <li>0:25&ndash;0:45 &mdash; pattern break: rewind to &ldquo;three days earlier&rdquo;</li>
+      <li>One open loop opened at 0:15 (&ldquo;why nobody noticed&rdquo;) resolved at 8:30</li>
+      <li>Chapter cards at 2:00 / 4:30 / 7:00</li>
+    </ul>
+
+    <h2>Script</h2>
+
+    <div class="scene">
+      <h3>Cold Open (0:00&ndash;0:25)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        On a Tuesday morning, one stock fell 74% before most people had finished their coffee.
+        No earnings report. No scandal. No warning. And when people finally looked at the
+        numbers &mdash; the numbers that had been sitting in public view for months &mdash; the
+        answer was right there.
+      </div>
+      <p class="marker">[VISUAL: ticker freeze-frame, red flash, cut to black]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        This is the story of the crash nobody saw. And more importantly, the signals that were
+        right in front of everyone.
+      </div>
+      <p class="marker">[OPEN LOOP &mdash; &ldquo;the signals everyone had&rdquo;]</p>
+    </div>
+
+    <div class="scene">
+      <h3>Rewind (0:25&ndash;0:45)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        To understand that morning, we have to go back three days. Because on Sunday night,
+        something happened in a trading forum that almost nobody noticed. And that&rsquo;s where
+        this story really starts.
+      </div>
+    </div>
+
+    <div class="scene">
+      <h3>Chapter 1 &mdash; The Signal (0:45&ndash;2:00)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        The company had been posting the same earnings surprise two quarters in a row. That
+        alone isn&rsquo;t unusual. What was unusual was the order of the announcements: revenue
+        first, and the cost warning buried in paragraph fourteen of the filing.
+      </div>
+      <p class="marker">[VISUAL: document scroll, paragraph 14 highlighted]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Investors skim the first page. That&rsquo;s human. But the people who read the cost
+        schedule saw the gap widening, quarter after quarter, until the story the numbers told
+        stopped matching the story the stock price told.
+      </div>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        By Monday, the gap was the kind that doesn&rsquo;t close quietly.
+      </div>
+    </div>
+
+    <div class="scene">
+      <h3>Chapter 2 &mdash; The Day It Broke (2:00&ndash;4:30)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Monday opened calm. A little thin, if you watched the volume &mdash; the kind of calm
+        that comes right before. Then, at 9:41, the sell orders started stacking up faster than
+        anyone was buying.
+      </div>
+      <p class="marker">[VISUAL: volume chart building, timecode callout 9:41]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Here&rsquo;s what most people get wrong about a crash like this: it isn&rsquo;t one
+        moment. It&rsquo;s a sequence &mdash; the big holders move first, the price slowly gives
+        way, and then the algorithms that watch other algorithms notice. By the time the average
+        trader reacted, the easy exit had already happened.
+      </div>
+      <p class="marker">[BEAT]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        And the thing nobody expected: the short sellers who were certain about this exact
+        failure &mdash; had mostly already been paying other people for that certainty.
+      </div>
+      <p class="marker">[OPEN LOOP &mdash; &ldquo;who were the short sellers?&rdquo;]</p>
+    </div>
+
+    <div class="scene">
+      <h3>Chapter 3 &mdash; Who Knew (4:30&ndash;7:00)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        A public filing, a few months earlier, listed three institutional holders who&rsquo;d
+        quietly cut their positions. No press, no exit interview, no exit at all. Just a number
+        changing in a document nobody reads.
+      </div>
+      <p class="marker">[VISUAL: filing page, positions compared side by side]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Regulators call this legal. Markets call it information. And the people who sit on the
+        other side of a table like that one, they call it something else entirely.
+      </div>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        The crash on Tuesday morning wasn&rsquo;t a crash, not really. It was a reveal.
+      </div>
+    </div>
+
+    <div class="scene">
+      <h3>Resolution &mdash; The Loop Closes (7:00&ndash;8:30)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        So back to the open question from the start: why did nobody see it? Not because the
+        signals were hidden. Because the signal was <em>distributed</em> &mdash; each piece, in one
+        document, meant something, but it took all four of them together to mean it.
+      </div>
+      <p class="marker">[VISUAL: four items assembling into one line]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Revenue first, cost warning buried, holders cutting quietly, and volume going thin on
+        Monday. None of those four is a signal by itself. Together, they are.
+      </div>
+    </div>
+
+    <div class="scene">
+      <h3>Outro + CTA (8:30&ndash;9:15)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        The lesson from this one isn&rsquo;t &ldquo;buy early.&rdquo; It&rsquo;s that public
+        markets run on a two-speed system: one for the people who read everything, and one for
+        everyone else. And knowing which speed you&rsquo;re on is the whole game.
+      </div>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Next episode, we do the same exercise on a stock that went the opposite way &mdash; the
+        one where the quiet signals pointed up and nobody would touch it.
+      </div>
+      <p class="marker">[SOFT CTA]</p>
+      <p>If that&rsquo;s the kind of thing you like, the channel covers one of these stories a
+        month. Subscribe if you want to be here for the next one.</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Until then &mdash; keep reading the small print.
+      </div>
+    </div>
+
+    <h2>Structure notes (why it&rsquo;s written this way)</h2>
+    <ul>
+      <li>Cold open lands in the middle of the story, not at the beginning &mdash; standard retention design for documentary long-form.</li>
+      <li>Open loop opened at 0:15 (why nobody noticed) and closed at 8:30 &mdash; one long-running thread to keep viewers past the midpoint.</li>
+      <li>Three chapters of roughly equal length so the video can be chunked into &ldquo;watch later&rdquo; and &ldquo;rewatch&rdquo; behaviour without feeling front-loaded.</li>
+      <li>CTA is a soft, topically-matched one (one per month) rather than a hard &ldquo;smash subscribe&rdquo; &mdash; fits documentary register.</li>
+    </ul>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="../index.html">&larr; Back to the portfolio</a>
+    <p class="note">All samples on this site are original concept work (practice samples), not paid
+      client work. No client names, logos or numbers are shown.</p>
+  </div>
+</footer>
+
+</body>
+</html>

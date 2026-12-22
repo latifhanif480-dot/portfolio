@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg4" cx="60%" cy="45%" r="95%">
+      <stop offset="0%" stop-color="#4a1530"/>
+      <stop offset="50%" stop-color="#220a1a"/>
+      <stop offset="100%" stop-color="#0a0308"/>
+    </radialGradient>
+    <filter id="glow4" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg4)"/>
+
+  <!-- giant faint 100x -->
+  <text x="1010" y="560" text-anchor="middle" font-family="'Arial Black','Arial',sans-serif"
+        font-size="400" font-weight="900" fill="none" stroke="#ff5544" stroke-width="3" opacity="0.12">100x</text>
+
+  <!-- coin cascade left -->
+  <g filter="url(#glow4)">
+    <g transform="translate(190 560)"><circle r="46" fill="#ffd60a" stroke="#7a5c00" stroke-width="5"/><text x="0" y="18" text-anchor="middle" font-family="'Arial Black','Arial',sans-serif" font-size="52" font-weight="900" fill="#7a5c00">$</text></g>
+    <g transform="translate(320 470)"><circle r="38" fill="#ffe066" stroke="#7a5c00" stroke-width="4"/><text x="0" y="15" text-anchor="middle" font-family="'Arial Black','Arial',sans-serif" font-size="44" font-weight="900" fill="#7a5c00">$</text></g>
+    <g transform="translate(250 330)"><circle r="30" fill="#ffd60a" stroke="#7a5c00" stroke-width="4"/><text x="0" y="12" text-anchor="middle" font-family="'Arial Black','Arial',sans-serif" font-size="36" font-weight="900" fill="#7a5c00">$</text></g>
+    <g transform="translate(380 230)"><circle r="22" fill="#ffe066" stroke="#7a5c00" stroke-width="3"/><text x="0" y="9" text-anchor="middle" font-family="'Arial Black','Arial',sans-serif" font-size="28" font-weight="900" fill="#7a5c00">$</text></g>
+  </g>
+  <!-- trail -->
+  <polyline points="190,616 250,486 320,414 380,300 520,210 680,150 860,120" fill="none" stroke="#ffd60a" stroke-width="6" stroke-dasharray="4 16" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- big coin, center-right, glowing -->
+  <g transform="translate(780 330)" filter="url(#glow4)">
+    <circle r="170" fill="#ffd60a" stroke="#7a5c00" stroke-width="10"/>
+    <circle r="132" fill="none" stroke="#7a5c00" stroke-width="4" stroke-dasharray="10 8" opacity="0.7"/>
+    <text x="0" y="74" text-anchor="middle" font-family="'Arial Black','Arial',sans-serif" font-size="190" font-weight="900" fill="#5a4300">$</text>
+  </g>
+
+  <!-- headline -->
+  <text x="80" y="170" font-family="'Arial Black','Arial',sans-serif" font-size="120" font-weight="900" fill="#ffffff">I GAVE</text>
+  <text x="80" y="300" font-family="'Arial Black','Arial',sans-serif" font-size="150" font-weight="900" fill="#ffd60a" filter="url(#glow4)">WEIRD ADVICE</text>
+
+  <!-- chip -->
+  <rect x="80" y="352" width="430" height="48" rx="24" fill="#000000" opacity="0.55"/>
+  <text x="295" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#ff8a7a" letter-spacing="1">BUSINESS · EP 04</text>
+
+  <!-- concept-work label -->
+  <rect x="962" y="664" width="262" height="38" rx="19" fill="#000000" opacity="0.62"/>
+  <text x="1093" y="690" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d8a096" letter-spacing="2">CONCEPT WORK · PRACTICE</text>
+</svg>

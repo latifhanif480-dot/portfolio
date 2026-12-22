@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Concept script sample: Why 80% of Startups Die — a ~7-minute business talking-head script, written as original practice work by Saad Ansari.">
+<title>Why 80% of Startups Die — Script · Saad Ansari Portfolio</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --surface: #141926;
+    --surface-2: #1b2233;
+    --text: #eef1f7;
+    --muted: #9aa4ba;
+    --accent: #ffd60a;
+    --accent-2: #39ff88;
+    --line: #2a3350;
+    --tag: #101623;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --surface-2: #eef1f7;
+      --text: #161922;
+      --muted: #5a6379;
+      --accent: #1a1a1a;
+      --accent-2: #0c7a43;
+      --line: #dde2ec;
+      --tag: #f0f1f5;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent-2); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { padding: 52px 0 34px; border-bottom: 1px solid var(--line); }
+  .back { display: inline-block; font-size: 14px; margin-bottom: 20px; }
+  .kicker {
+    font-size: 13px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent-2);
+  }
+  h1 {
+    font-size: clamp(28px, 4.5vw, 42px);
+    font-weight: 800; letter-spacing: -0.02em; margin-top: 10px;
+  }
+  .sub { color: var(--muted); margin-top: 10px; font-size: 16px; }
+  .badge {
+    display: inline-block; margin-top: 16px;
+    background: var(--tag); border: 1px solid var(--line);
+    color: var(--accent);
+    font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 5px 12px; border-radius: 999px;
+  }
+  .concept-note {
+    background: var(--surface); border: 1px solid var(--line);
+    border-left: 4px solid var(--accent); border-radius: 10px;
+    padding: 14px 18px; margin-top: 20px;
+    font-size: 14px; color: var(--muted);
+  }
+  .concept-note strong { color: var(--text); }
+  main { padding: 34px 0 10px; }
+  .doc { max-width: 780px; }
+  .doc h2 {
+    font-size: 19px; font-weight: 800; margin: 36px 0 12px;
+    padding-top: 24px; border-top: 1px solid var(--line);
+  }
+  .doc h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+  .doc p { margin: 10px 0; }
+  .doc ul { margin: 10px 0 10px 20px; }
+  .doc li { margin: 6px 0; }
+  .meta-list { list-style: none; margin-left: 0; }
+  .meta-list li { padding-left: 0; }
+  .meta-list li strong { display: inline-block; min-width: 170px; color: var(--text); }
+  .scene { margin: 26px 0; }
+  .scene h3 {
+    font-size: 14px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--accent-2); margin-bottom: 10px;
+  }
+  .vo {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 10px; padding: 12px 16px; margin: 10px 0; font-size: 15.5px;
+  }
+  .vo .label {
+    display: block; font-size: 11.5px; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 6px;
+  }
+  .marker { font-size: 13px; font-weight: 600; color: var(--accent-2); margin: 12px 0; }
+  .ph {
+    background: var(--surface-2); border: 1px dashed var(--accent); border-radius: 5px;
+    padding: 1px 7px; font-weight: 600; font-size: 0.9em;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    margin-top: 44px; padding: 26px 0 56px;
+    color: var(--muted); font-size: 13.5px;
+  }
+  footer .note { margin-top: 8px; }
+  @media (max-width: 600px) {
+    header { padding: 36px 0 26px; }
+    .meta-list li strong { display: block; min-width: 0; margin-bottom: 2px; }
+  }
+  @media print {
+    @page { margin: 12mm; }
+    body { background: #fff; color: #111; }
+    .back { display: none; }
+    header { padding: 0 0 16px; border-bottom: 1px solid #ccc; }
+    .kicker { color: #0c7a43; }
+    h1 { color: #111; }
+    .sub, .doc, .doc li, .doc p, .doc h2 { color: #111; }
+    .doc h2 { border-top-color: #ccc; }
+    .badge { color: #7a5c00; background: #fff; border-color: #ffd60a; }
+    .concept-note { background: #fff; border-color: #ccc; border-left-color: #ffd60a; color: #444; }
+    .scene h3, .marker { color: #0c7a43; }
+    .vo { background: #fff; border-color: #ccc; }
+    .vo .label { color: #555; }
+    .ph { background: #fff; border-color: #888; color: #111; }
+    footer { border-top-color: #ccc; color: #555; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="back" href="../index.html">&larr; Back to portfolio</a>
+    <div class="kicker">Portfolio &mdash; Concept Work</div>
+    <h1>Why 80% of Startups Die<br>(And What the 20% Do Instead)</h1>
+    <p class="sub">Script sample &middot; Business talking-head + b-roll &middot; ~7 min</p>
+    <span class="badge">Concept Work / Practice Sample</span>
+    <div class="concept-note">
+      <strong>Concept work, not client work.</strong> Original script written for the Saad Ansari
+      concept portfolio &mdash; not paid or client work. Hosted talking-head format with
+      cutaways and b-roll notes. All figures are written as on-screen
+      <span class="ph">placeholders</span> &mdash; the point of this sample is structure and
+      pacing, not data. No client names, brands or numbers are claimed anywhere on this page.
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="doc">
+
+    <h2>Video meta (as written for the sample)</h2>
+    <ul class="meta-list">
+      <li><strong>Title</strong> Why 80% of Startups Die (And What the 20% Do Instead)</li>
+      <li><strong>Format</strong> Talking-head + b-roll, 6:00&ndash;8:00</li>
+      <li><strong>Thumbnail on file</strong> <a href="../thumbnails/bus-1-scope.svg">bus-1-scope.svg</a> (&ldquo;WHY 80% OF STARTUPS DIE&rdquo;)</li>
+      <li><strong>Register</strong> Direct, no hype; numbers appear as b-roll, not shouted</li>
+    </ul>
+
+    <h2>Script</h2>
+
+    <div class="scene">
+      <h3>Hook (0:00&ndash;0:30)</h3>
+      <div class="vo"><span class="label">Host (to camera)</span>
+        Eighty percent of startups die. But almost nobody dies from the reason everyone
+        thinks &mdash; and that reason is &ldquo;bad product.&rdquo; The product is rarely the
+        killer. <em>[cut to b-roll: post-it wall, pivoted feature list]</em> The killer is a
+        timing problem, and it&rsquo;s the one most founders don&rsquo;t even know they have.
+      </div>
+      <div class="vo"><span class="label">Host</span>
+        In the next few minutes: the actual cause of most of the failures, the one metric
+        that separates the 80% from the 20%, and the question you should ask before you hire
+        anyone.
+      </div>
+      <p class="marker">[OPEN LOOP &mdash; &ldquo;the question you should ask before you hire anyone&rdquo;]</p>
+    </div>
+
+    <div class="scene">
+      <h3>Act 1 &mdash; The Real Cause (0:30&ndash;2:30)</h3>
+      <div class="vo"><span class="label">Host</span>
+        Start with what the data actually says. The failure stats people cite &mdash; and I&rsquo;ll
+        show you them on screen &mdash; break down in a way that surprises most founders. A big
+        share of failures aren&rsquo;t &ldquo;nobody wanted it.&rdquo; They&rsquo;re &ldquo;nobody wanted it
+        <em>yet</em>.&rdquo; <em>[b-roll: chart, on-screen callout <span class="ph">{{failure stat &mdash; source}}</span>]</em>
+      </div>
+      <div class="vo"><span class="label">Host</span>
+        There&rsquo;s a difference between no market and a market that isn&rsquo;t ready. One means
+        you built the wrong thing. The other means you built it too early. Most founders
+        confuse the two, and that confusion costs them the one thing a startup can&rsquo;t buy
+        back: time.
+      </div>
+      <div class="vo"><span class="label">Host (leaning in)</span>
+        Here&rsquo;s the part that stings a little. &ldquo;Too early&rdquo; usually looks exactly like
+        &ldquo;too small&rdquo; from the inside. The market feels quiet. The customers are polite.
+        Nothing is wrong on the surface.
+      </div>
+    </div>
+
+    <div class="scene">
+      <h3>Act 2 &mdash; The One Metric (2:30&ndash;4:30)</h3>
+      <div class="vo"><span class="label">Host</span>
+        So what separates the 20%? Not more funding. Not a better deck. One number I&rsquo;d
+        check before I checked anything else: the ratio of demand you can <em>capture</em>
+        right now versus the demand that&rsquo;s actually there.
+      </div>
+      <p class="marker">[b-roll: simple 2x2, quadrants labelled &ldquo;big market / ready now&rdquo; etc.]</p>
+      <div class="vo"><span class="label">Host</span>
+        Founders in the 20% don&rsquo;t ask &ldquo;is this a big market?&rdquo; They ask &ldquo;what
+        percentage of this market would switch to us <em>this quarter</em>?&rdquo; If the answer is
+        small, that&rsquo;s not a market problem. That&rsquo;s a timing problem &mdash; and timing
+        problems have solutions.
+      </div>
+      <div class="vo"><span class="label">Host</span>
+        The 80% keep pouring into the same mistake: bigger launch, bigger ads, louder
+        announcements. All of which make &ldquo;too early&rdquo; even more expensive.
+      </div>
+      <p class="marker">[BEAT &mdash; let the point land]</p>
+    </div>
+
+    <div class="scene">
+      <h3>Act 3 &mdash; The Hiring Question (4:30&ndash;6:00)</h3>
+      <div class="vo"><span class="label">Host</span>
+        Which brings me to the question I said at the top: what should you ask before you
+        hire anyone?
+      </div>
+      <div class="vo"><span class="label">Host (slower)</span>
+        Ask the candidate this: &ldquo;Walk me through the last time the thing you built turned
+        out to be too early &mdash; and how you figured that out before the money ran out.&rdquo;
+      </div>
+      <div class="vo"><span class="label">Host</span>
+        Not &ldquo;tell me about a startup you joined.&rdquo; Not &ldquo;where did you add value.&rdquo; The
+        second question tells you whether the person has <em>felt</em> the timing problem, and
+        whether they have a way of catching it early. If they can&rsquo;t answer that, the safest
+        move is a contract, not a co-founder.
+      </div>
+      <p class="marker">[LOOP CLOSE &mdash; &ldquo;the question you should ask before you hire anyone&rdquo;]</p>
+    </div>
+
+    <div class="scene">
+      <h3>CTA (6:00&ndash;6:30)</h3>
+      <div class="vo"><span class="label">Host</span>
+        If you want the version of this that&rsquo;s a worksheet &mdash; the actual numbers, the
+        quadrants, the hiring questions in one page &mdash; that&rsquo;s in the next video, and
+        it&rsquo;s free.
+      </div>
+      <div class="vo"><span class="label">Host</span>
+        And if this one was useful, the channel does one breakdown like this a month.
+        Subscribe so the next one isn&rsquo;t a surprise.
+      </div>
+      <div class="vo"><span class="label">Host (to camera, closing)</span>
+        Build for the market that&rsquo;s ready. Not the one that will be.
+      </div>
+    </div>
+
+    <h2>Structure notes (why it&rsquo;s written this way)</h2>
+    <ul>
+      <li>Hook names the misconception directly (&ldquo;bad product&rdquo;) instead of teeing it up gently &mdash; talking-head retention runs on a claim in the first five seconds.</li>
+      <li>Loop opened at 0:30 (&ldquo;the hiring question&rdquo;) and closed at 4:30 &mdash; placed in the third act so it carries viewers through the middle.</li>
+      <li>B-roll calls are written as <span class="ph">{{failure stat &mdash; source}}</span> placeholders on purpose: the script shows where data would go without claiming any specific figure or source.</li>
+      <li>Three acts of roughly equal weight, each with one idea only; CTA is a single next-video pointer, not a stack of asks.</li>
+    </ul>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="../index.html">&larr; Back to the portfolio</a>
+    <p class="note">All samples on this site are original concept work (practice samples), not paid
+      client work. No client names, logos or numbers are shown.</p>
+  </div>
+</footer>
+
+</body>
+</html>

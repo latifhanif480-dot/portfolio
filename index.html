@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Saad Ansari — video editing, scriptwriting, YouTube automation, AI video creation, graphic design and AI prompt engineering. Selected concept work (practice samples): thumbnails, scripts and edit briefs.">
+<title>Saad Ansari — Thumbnails, Scripts &amp; Edit Briefs</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --surface: #141926;
+    --surface-2: #1b2233;
+    --text: #eef1f7;
+    --muted: #9aa4ba;
+    --accent: #ffd60a;
+    --accent-2: #39ff88;
+    --line: #2a3350;
+    --tag: #101623;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --surface-2: #eef1f7;
+      --text: #161922;
+      --muted: #5a6379;
+      --accent: #1a1a1a;
+      --accent-2: #0c7a43;
+      --line: #dde2ec;
+      --tag: #f0f1f5;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    padding: 64px 0 40px;
+    border-bottom: 1px solid var(--line);
+  }
+  .kicker {
+    font-size: 13px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent-2);
+  }
+  h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    font-weight: 800; letter-spacing: -0.02em; margin-top: 10px;
+  }
+  .sub { color: var(--muted); max-width: 640px; margin-top: 12px; font-size: 17px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .chip {
+    background: var(--tag); border: 1px solid var(--line); border-radius: 999px;
+    padding: 5px 14px; font-size: 13px; font-weight: 600; color: var(--muted);
+  }
+
+  .disclaimer {
+    background: var(--surface); border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px; padding: 16px 20px; margin: 28px 0 8px;
+    font-size: 14.5px; color: var(--muted);
+  }
+  .disclaimer strong { color: var(--text); }
+
+  section { padding: 44px 0; }
+  h2 {
+    font-size: 22px; font-weight: 800; letter-spacing: -0.01em;
+    margin-bottom: 6px;
+  }
+  .section-note { color: var(--muted); font-size: 14.5px; margin-bottom: 26px; }
+
+  .grid {
+    display: grid; gap: 26px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .card .thumb { position: relative; }
+  .card img { width: 100%; height: auto; display: block; }
+  .badge {
+    position: absolute; top: 10px; left: 10px;
+    background: rgba(0,0,0,0.72); color: #ffd60a;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 5px 10px; border-radius: 999px;
+  }
+  .card-body { padding: 18px 20px 22px; }
+  .card-title { font-size: 16.5px; font-weight: 700; }
+  .card-cat {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--accent-2); margin-bottom: 6px;
+  }
+  .card-desc { color: var(--muted); font-size: 14px; margin-top: 8px; }
+  .card-desc em { font-style: normal; color: var(--text); font-weight: 600; }
+  .doc-body { padding: 20px 22px 22px; }
+  .doc-card .badge { position: static; display: inline-block; margin-bottom: 14px; }
+  a { color: var(--accent-2); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .skills { display: grid; gap: 14px; grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 760px) { .skills { grid-template-columns: repeat(2, 1fr); } }
+  .skill {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 18px 20px;
+  }
+  .skill h3 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+  .skill p { font-size: 13.5px; color: var(--muted); }
+
+  .about { max-width: 720px; }
+  .about p { color: var(--muted); font-size: 15.5px; }
+  .about p + p { margin-top: 12px; }
+  .about strong { color: var(--text); }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 30px 0 60px;
+    color: var(--muted); font-size: 13.5px;
+  }
+  footer .note { margin-top: 10px; }
+
+  .print-only { display: none; }
+
+  @media print {
+    @page { margin: 12mm; }
+    body { background: #fff; color: #111; }
+    .no-print { display: none !important; }
+    header { padding: 0 0 18px; }
+    .print-only { display: block; margin-bottom: 14px; color: #444; font-size: 11pt; }
+    h2 { font-size: 16pt; }
+    .card { break-inside: avoid; border: 1px solid #ccc; }
+    .badge { position: static; display: inline-block; margin-bottom: 8px; color: #7a5c00; background: #fff; border: 1px solid #ffd60a; }
+    .card .thumb { position: static; }
+    .grid { grid-template-columns: repeat(2, 1fr); gap: 10mm; }
+    section { padding: 10mm 0; }
+    .card-title { color: #111; }
+    .card-desc, .section-note, .skill p, .about p, footer { color: #444; }
+    .card-cat { color: #0c7a43; }
+    .kicker { color: #0c7a43; }
+    .disclaimer { color: #444; border-left-color: #ffd60a; }
+    .chip { border: 1px solid #ccc; color: #444; background: #fff; }
+    .skill { border: 1px solid #ccc; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Portfolio — Concept Work</div>
+    <h1>Saad Ansari</h1>
+    <p class="sub">Video editor and graphic designer based in Pakistan, working fully remote.
+      I design thumbnails, scripts and edits built around what the video actually
+      promises — the hook first, the polish second.</p>
+    <div class="meta">
+      <span class="chip">Video editing</span>
+      <span class="chip">Scriptwriting</span>
+      <span class="chip">YouTube automation</span>
+      <span class="chip">AI video creation</span>
+      <span class="chip">Graphic design</span>
+      <span class="chip">AI prompt engineering</span>
+    </div>
+    <div class="disclaimer no-print">
+      <strong>Concept work, not client work.</strong> Every sample on this page is original
+      practice work I made from scratch to show how I think about thumbnails, scripts
+      and edits. None of these were made for a paid client, and no client names,
+      logos or numbers are shown.
+    </div>
+    <p class="print-only">All samples on this page are original concept work and practice
+    samples. None were made for a paid client; no client names, logos or numbers are shown.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Thumbnail concept samples</h2>
+    <p class="section-note">Six original concepts across the formats I work in: finance
+      documentary, business YouTube, and general YouTube. Each card states the idea
+      and what the design is doing.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="thumb">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <img src="thumbnails/fd-1-crash.svg" alt="Concept thumbnail: The Crash Nobody Saw — candlestick chart collapsing over a broken bank silhouette">
+        </div>
+        <div class="card-body">
+          <div class="card-cat">Finance documentary</div>
+          <div class="card-title">The Crash Nobody Saw</div>
+          <p class="card-desc">A documentary episode about an unseen economic downturn.
+            The drop <em>is</em> the story: one strong red line over candlesticks and a
+            broken bank reads instantly at small size, no face or clutter needed.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <img src="thumbnails/fd-2-printed.svg" alt="Concept thumbnail: Money From Nothing — a stack of banknotes with a red PRINTED stamp">
+        </div>
+        <div class="card-body">
+          <div class="card-cat">Finance documentary</div>
+          <div class="card-title">Money From Nothing</div>
+          <p class="card-desc">An episode on money that appeared without a source. The
+            <em>PRINTED</em> stamp supplies the twist — it changes how the bill stack is
+            read, which is the whole hook on the title card.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <img src="thumbnails/bus-1-scope.svg" alt="Concept thumbnail: Why 80% of Startups Die — rising bar chart with scissors cutting through it">
+        </div>
+        <div class="card-body">
+          <div class="card-cat">YouTube business</div>
+          <div class="card-title">Why 80% of Startups Die</div>
+          <p class="card-desc">A business breakdown on startup failure. The rising chart
+            plus the <em>scissors</em> shows the tension — growth that gets cut short —
+            which is a stronger visual claim than any failed-logo montage.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <img src="thumbnails/bus-2-100.svg" alt="Concept thumbnail: I Gave Weird Advice — a glowing gold dollar coin with a small coin cascade">
+        </div>
+        <div class="card-body">
+          <div class="card-cat">YouTube business</div>
+          <div class="card-title">I Gave Weird Advice</div>
+          <p class="card-desc">A contradictory business-advice episode. The oversized
+            coin carries the curiosity gap; the cascade behind it implies
+            <em>scale</em> without needing a person's face or a chart.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <img src="thumbnails/gen-1-brain.svg" alt="Concept thumbnail: Your Brain Is Lying To You — a stylized brain silhouette with glowing circuit nodes">
+        </div>
+        <div class="card-body">
+          <div class="card-cat">General YouTube</div>
+          <div class="card-title">Your Brain Is Lying To You</div>
+          <p class="card-desc">A science explainer. The brain silhouette with
+            <em>circuit nodes inside</em> bridges "biology" and "why it misleads" in one
+            image — a common visual for this niche, built flat for legibility at small size.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <img src="thumbnails/gen-2-sleep.svg" alt="Concept thumbnail: Why You Cannot Sleep — a city at dusk with a low sun behind the skyline">
+        </div>
+        <div class="card-body">
+          <div class="card-cat">General YouTube</div>
+          <div class="card-title">Why You Cannot Sleep</div>
+          <p class="card-desc">A health/wellness episode. The <em>city-at-dusk</em> scene
+            (low sun, lit windows, one glowing tower tip) sets the mood — restlessness
+            in a city that will not quiet down.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Script samples</h2>
+    <p class="section-note">Three original scripts, each matched to one of the thumbnail
+      concepts above. Uncertain figures and research references are left as fill-in
+      placeholders — no invented citations or numbers.</p>
+
+    <div class="grid">
+      <div class="card doc-card">
+        <div class="doc-body">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <div class="card-cat">Finance documentary · ~10 min</div>
+          <div class="card-title">The Crash Nobody Saw</div>
+          <p class="card-desc">Full documentary script with a retention map: cold open,
+            pattern break, and an open loop planted at 0:15 and paid off at 8:30,
+            with VISUAL / BEAT / LOOP markers throughout. Pairs with the "The Crash
+            Nobody Saw" thumbnail. <a href="scripts/script-1-finance-doc.html">Read the script</a></p>
+        </div>
+      </div>
+
+      <div class="card doc-card">
+        <div class="doc-body">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <div class="card-cat">Business · talking-head + b-roll · ~7 min</div>
+          <div class="card-title">Why 80% of Startups Die</div>
+          <p class="card-desc">Claim-first hook, one idea per act, a single retention loop
+            opened at 0:30 and closed at 4:30, and on-screen stat placeholders instead
+            of invented figures. Pairs with the "Why 80% of Startups Die" thumbnail.
+            <a href="scripts/script-2-business-talk.html">Read the script</a></p>
+        </div>
+      </div>
+
+      <div class="card doc-card">
+        <div class="doc-body">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <div class="card-cat">Science explainer · ~6 min</div>
+          <div class="card-title">Your Brain Is Lying To You</div>
+          <p class="card-desc">Curiosity-led structure built on analogies over jargon, one
+            idea per ~90-second beat; study references are left as deliberate fill-in
+            markers so nothing is cited that isn't verified. Pairs with the "Your Brain
+            Is Lying To You" thumbnail.
+            <a href="scripts/script-3-science-explainer.html">Read the script</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Video edit samples</h2>
+    <p class="section-note">Two complete edit briefs — timeline map, pacing rules, sound
+      design and delivery specs. A finished cut needs source footage that doesn't
+      exist here, so each brief is the working plan instead, clearly labeled as
+      concept work.</p>
+
+    <div class="grid">
+      <div class="card doc-card">
+        <div class="doc-body">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <div class="card-cat">Long-form retention edit · ~10 min</div>
+          <div class="card-title">The Crash Nobody Saw</div>
+          <p class="card-desc">Full cut plan: timecode timeline map, average shot-length
+            rules, music beds and SFX map with LUFS targets, and delivery specs
+            (1080p, H.264, -14 LUFS, SRT captions, 60-second promo cut). Built
+            from the finance documentary script.
+            <a href="demos/demo-1-longform-retention.html">Read the brief</a></p>
+        </div>
+      </div>
+
+      <div class="card doc-card">
+        <div class="doc-body">
+          <span class="badge">Concept Work / Practice Sample</span>
+          <div class="card-cat">Short-form loop edit · 60s vertical</div>
+          <div class="card-title">Your Brain Is Lying To You</div>
+          <p class="card-desc">A 60-second vertical loop: 2.2-second average shots, a
+            designed loop seam, 120 BPM music bed, burned-in captions and a
+            1:1 crop spec. Built from the science explainer script.
+            <a href="demos/demo-2-shortform-loop.html">Read the brief</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>What I do</h2>
+    <p>I'm a remote creative based in Pakistan: <strong>video editing, scriptwriting,
+      YouTube automation, AI video creation, graphic design and AI prompt
+      engineering.</strong> Thumbnails are where I work closest to the click — I start
+      from what the video promises and build around the strongest visual hook, then keep
+      the review loop short so iterations stay cheap.</p>
+    <p>Everything on this page is concept work I made from scratch. I don't list client
+      names or results I can't back up — when you need proof, I'm happy to run a small
+      paid test piece on one of your own videos.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill"><h3>Video editing</h3><p>Long-form and short-form cuts built around retention and the edit's rhythm.</p></div>
+      <div class="skill"><h3>Scriptwriting</h3><p>Scripts written for the topic and the audience, structured to hold attention.</p></div>
+      <div class="skill"><h3>YouTube automation</h3><p>Faceless and semi-faceless channel workflows, from topic to finished cut.</p></div>
+      <div class="skill"><h3>AI video creation</h3><p>Building short-form video with current AI video tools in a repeatable pipeline.</p></div>
+      <div class="skill"><h3>Graphic design</h3><p>Thumbnails, channel packaging and social graphics designed for the click.</p></div>
+      <div class="skill"><h3>AI prompt engineering</h3><p>Writing prompts that give consistent, usable creative output.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="no-print">
+  <div class="wrap">
+    <strong>Contact:</strong> share this page and I'll follow up on LinkedIn.
+    <span class="note">All samples are original concept work (practice samples), not paid client work.
+      No client names, logos or numbers are shown anywhere on this page.</span>
+  </div>
+</footer>
+
+</body>
+</html>

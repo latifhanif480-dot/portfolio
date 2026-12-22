@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Concept script sample: Your Brain Is Lying To You (On Purpose) — a ~6-minute science-explainer script, written as original practice work by Saad Ansari.">
+<title>Your Brain Is Lying To You — Script · Saad Ansari Portfolio</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --surface: #141926;
+    --surface-2: #1b2233;
+    --text: #eef1f7;
+    --muted: #9aa4ba;
+    --accent: #ffd60a;
+    --accent-2: #39ff88;
+    --line: #2a3350;
+    --tag: #101623;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --surface-2: #eef1f7;
+      --text: #161922;
+      --muted: #5a6379;
+      --accent: #1a1a1a;
+      --accent-2: #0c7a43;
+      --line: #dde2ec;
+      --tag: #f0f1f5;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent-2); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { padding: 52px 0 34px; border-bottom: 1px solid var(--line); }
+  .back { display: inline-block; font-size: 14px; margin-bottom: 20px; }
+  .kicker {
+    font-size: 13px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent-2);
+  }
+  h1 {
+    font-size: clamp(28px, 4.5vw, 42px);
+    font-weight: 800; letter-spacing: -0.02em; margin-top: 10px;
+  }
+  .sub { color: var(--muted); margin-top: 10px; font-size: 16px; }
+  .badge {
+    display: inline-block; margin-top: 16px;
+    background: var(--tag); border: 1px solid var(--line);
+    color: var(--accent);
+    font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 5px 12px; border-radius: 999px;
+  }
+  .concept-note {
+    background: var(--surface); border: 1px solid var(--line);
+    border-left: 4px solid var(--accent); border-radius: 10px;
+    padding: 14px 18px; margin-top: 20px;
+    font-size: 14px; color: var(--muted);
+  }
+  .concept-note strong { color: var(--text); }
+  main { padding: 34px 0 10px; }
+  .doc { max-width: 780px; }
+  .doc h2 {
+    font-size: 19px; font-weight: 800; margin: 36px 0 12px;
+    padding-top: 24px; border-top: 1px solid var(--line);
+  }
+  .doc h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+  .doc p { margin: 10px 0; }
+  .doc ul { margin: 10px 0 10px 20px; }
+  .doc li { margin: 6px 0; }
+  .meta-list { list-style: none; margin-left: 0; }
+  .meta-list li { padding-left: 0; }
+  .meta-list li strong { display: inline-block; min-width: 170px; color: var(--text); }
+  .scene { margin: 26px 0; }
+  .scene h3 {
+    font-size: 14px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--accent-2); margin-bottom: 10px;
+  }
+  .vo {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 10px; padding: 12px 16px; margin: 10px 0; font-size: 15.5px;
+  }
+  .vo .label {
+    display: block; font-size: 11.5px; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 6px;
+  }
+  .marker { font-size: 13px; font-weight: 600; color: var(--accent-2); margin: 12px 0; }
+  .ph {
+    background: var(--surface-2); border: 1px dashed var(--accent); border-radius: 5px;
+    padding: 1px 7px; font-weight: 600; font-size: 0.9em;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    margin-top: 44px; padding: 26px 0 56px;
+    color: var(--muted); font-size: 13.5px;
+  }
+  footer .note { margin-top: 8px; }
+  @media (max-width: 600px) {
+    header { padding: 36px 0 26px; }
+    .meta-list li strong { display: block; min-width: 0; margin-bottom: 2px; }
+  }
+  @media print {
+    @page { margin: 12mm; }
+    body { background: #fff; color: #111; }
+    .back { display: none; }
+    header { padding: 0 0 16px; border-bottom: 1px solid #ccc; }
+    .kicker { color: #0c7a43; }
+    h1 { color: #111; }
+    .sub, .doc, .doc li, .doc p, .doc h2 { color: #111; }
+    .doc h2 { border-top-color: #ccc; }
+    .badge { color: #7a5c00; background: #fff; border-color: #ffd60a; }
+    .concept-note { background: #fff; border-color: #ccc; border-left-color: #ffd60a; color: #444; }
+    .scene h3, .marker { color: #0c7a43; }
+    .vo { background: #fff; border-color: #ccc; }
+    .vo .label { color: #555; }
+    .ph { background: #fff; border-color: #888; color: #111; }
+    footer { border-top-color: #ccc; color: #555; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="back" href="../index.html">&larr; Back to portfolio</a>
+    <div class="kicker">Portfolio &mdash; Concept Work</div>
+    <h1>Your Brain Is Lying To You<br>(On Purpose)</h1>
+    <p class="sub">Script sample &middot; Science explainer &middot; ~6 min</p>
+    <span class="badge">Concept Work / Practice Sample</span>
+    <div class="concept-note">
+      <strong>Concept work, not client work.</strong> Original script written for the Saad Ansari
+      concept portfolio &mdash; not paid or client work. Science-explainer register: curiosity-led,
+      one idea per beat, analogies over jargon. No studies, researchers or figures are claimed
+      &mdash; every scientific reference point is left as a
+      <span class="ph">fill-in placeholder</span> for the fact-checker or channel owner. No client
+      names, brands or numbers are claimed anywhere on this page.
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="doc">
+
+    <h2>Video meta (as written for the sample)</h2>
+    <ul class="meta-list">
+      <li><strong>Title</strong> Your Brain Is Lying To You (On Purpose)</li>
+      <li><strong>Format</strong> Explainer, 5:30&ndash;6:30</li>
+      <li><strong>Thumbnail on file</strong> <a href="../thumbnails/gen-1-brain.svg">gen-1-brain.svg</a> (&ldquo;YOUR BRAIN IS LYING TO YOU&rdquo;)</li>
+      <li><strong>Register</strong> Curious, conversational, no lab-coat formality</li>
+    </ul>
+
+    <h2>Script</h2>
+
+    <div class="scene">
+      <h3>Hook (0:00&ndash;0:35)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Right now, you are doing it again. Your brain is taking what just happened, rewriting
+        the part that was boring, and quietly boosting the part that was dramatic.
+        <em>[VISUAL: film strip, frames being swapped]</em> You didn&rsquo;t make that choice. No one
+        did &mdash; it&rsquo;s how the system works.
+      </div>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        In the next few minutes we&rsquo;ll look at three ways your memory runs its own editing
+        suite &mdash; and the last one is the one that changes how you should argue with your past
+        self.
+      </div>
+      <p class="marker">[OPEN LOOP &mdash; &ldquo;the third one, which changes how you argue with your past self&rdquo;]</p>
+    </div>
+
+    <div class="scene">
+      <h3>Beat 1 &mdash; The Construct, Not the Record (0:35&ndash;2:00)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Here&rsquo;s the one most people get backwards. Memory is not a recording you replay.
+        It&rsquo;s a reconstruction &mdash; rebuilt every time you recall it, from fragments, from the
+        story you told about it, and from whatever you&rsquo;ve learned since.
+      </div>
+      <p class="marker">[VISUAL: two versions of the same hallway, one with the door closed, one with it open]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Which means every time you remember something, you&rsquo;re not <em>reading</em> it.
+        You&rsquo;re <em>rewriting</em> it, with a pen you can&rsquo;t see.
+      </div>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        <span class="ph">{{Study reference 1 &mdash; fill in the specific research before publishing.}}</span>
+        The upshot in one line: confidence is not a measure of accuracy. Two people can describe
+        the same event with equal conviction and opposite details.
+      </div>
+    </div>
+
+    <div class="scene">
+      <h3>Beat 2 &mdash; The Edited Moment (2:00&ndash;3:30)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Second way: the moments that are most emotional are the ones that get the most edits.
+        Not because you care more &mdash; because the system marks the high-arousal moments as the
+        load-bearing ones, and load-bearing parts get reinforced on every rebuild.
+      </div>
+      <p class="marker">[VISUAL: highlighter pass over a timeline, one segment glowing]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        So the argument you had in the car on the way home gets sharper and sharper for months.
+        Not because it was that bad. Because it was the one the system kept re-welding.
+      </div>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        <span class="ph">{{Study reference 2 &mdash; fill in before publishing.}}</span> This is also why two
+        friends can hold completely different &ldquo;true stories&rdquo; of the same holiday and both be
+        telling the truth about what <em>they</em> remember.
+      </div>
+    </div>
+
+    <div class="scene">
+      <h3>Beat 3 &mdash; The One That Changes Arguments (3:30&ndash;5:00)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Now the one I teased at the start. Your brain doesn&rsquo;t just edit the past &mdash; it
+        edits the <em>you</em> who was in it.
+      </div>
+      <p class="marker">[BEAT]</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Ask yourself what you wanted five years ago, and the answer that comes out is not what
+        that person wanted. It&rsquo;s an answer the <em>current</em> you just assembled, wearing that
+        person&rsquo;s name.
+      </div>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        That&rsquo;s why the argument &ldquo;I told you I didn&rsquo;t want this back then&rdquo; loses so
+        reliably. Because the &ldquo;you&rdquo; on the other side of that sentence is a reconstruction
+        too. Both sides are editing. That&rsquo;s why the fix is not &ldquo;remember harder&rdquo; &mdash; it&rsquo;s
+        writing it down while it&rsquo;s still the <em>actual</em> thing.
+      </div>
+      <p class="marker">[LOOP CLOSE &mdash; the third way, the one that changes how you argue with your past self]</p>
+    </div>
+
+    <div class="scene">
+      <h3>CTA (5:00&ndash;5:45)</h3>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        If this one made you think about a memory you&rsquo;ve been certain about, the next video
+        takes the same idea and runs it in the opposite direction &mdash; the memories people
+        <em>don&rsquo;t</em> have, the gaps your brain fills in so smoothly you&rsquo;d never notice the
+        seam.
+      </div>
+      <p class="marker">[SOFT CTA]</p>
+      <p>Subscribe if you want that one. And if you ever find yourself and your best friend
+        holding two different versions of the same day &mdash; now you know why.</p>
+      <div class="vo"><span class="label">Narrator (V.O.)</span>
+        Your memory is an edit, not a tape. Use it like one.
+      </div>
+    </div>
+
+    <h2>Structure notes (why it&rsquo;s written this way)</h2>
+    <ul>
+      <li>Explainer pacing: one idea per beat, each beat capped at ~90 seconds so the video can hold a phone viewer&rsquo;s attention without chapters.</li>
+      <li>Loop opened at 0:35 (&ldquo;the third one&rdquo;) and closed at 5:00 &mdash; the loop is the payload, not a trick, so it lands as resolution rather than bait.</li>
+      <li><span class="ph">{{Study reference}}</span> markers are deliberate: an explainer script that can&rsquo;t be fact-checked before publishing is a liability, so the references are left as named placeholders instead of invented citations.</li>
+      <li>CTA points to one specific next video (topical, not generic) &mdash; the &ldquo;watch the next one&rdquo; pattern that holds viewers in a series rather than a one-off.</li>
+    </ul>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="../index.html">&larr; Back to the portfolio</a>
+    <p class="note">All samples on this site are original concept work (practice samples), not paid
+      client work. No client names, logos or numbers are shown.</p>
+  </div>
+</footer>
+
+</body>
+</html>
